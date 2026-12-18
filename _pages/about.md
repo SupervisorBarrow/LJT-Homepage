@@ -12,7 +12,7 @@ I am a first-year PhD candidate at the Hong Kong University of Science and Techn
 ## Academic Background
 
 - **Ph.D. in Computer Science**, Hong Kong University of Science and Technology (HKUST), 2024–Present. Advisor: Professor Junxian He.
-- **B.Eng.**, Shanghai Jiao Tong University (SJTU), 2020–2024 (graduated June 2024).
+- **B.Eng.**, Shanghai Jiao Tong University (SJTU), 2020–2024 (graduated June 2024). He was previously advised by Professor Junxian He during his undergraduate studies.
 - **Award:** Zhiyuan Honor Scholarship, Shanghai Jiao Tong University.
 
 ## Research Experience
